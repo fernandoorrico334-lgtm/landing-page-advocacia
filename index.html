@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advocacia Exemplo | Advocacia Especializada</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-XXXXXXXXXXX');
+  </script>
+
+  <!-- SUBSTITUA o SEU_LABEL_AQUI pelo label da conversão do Google Ads -->
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) !== 'undefined') {
+          window.open(url, '_blank');
+        }
+      };
+      gtag('event', 'conversion', {
+        'send_to': 'AW-XXXXXXXXXXX/SEU_LABEL_AQUI',
+        'event_callback': callback
+      });
+      return false;
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --gold: #c9a86a;
+      --text: #eaeaea;
+      --muted: #9ca3af;
+      --line: rgba(255,255,255,0.08);
+      --accent: #25d366;
+      --max: 1100px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.9)),
+        url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1600");
+      background-size: cover;
+      background-attachment: fixed;
+    }
+
+    .container {
+      width: min(100% - 32px, var(--max));
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(6px);
+      background: rgba(0,0,0,0.6);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .brand {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .btn {
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.2s;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #000;
+    }
+
+    .btn-primary:hover {
+      background: #1ebe5d;
+    }
+
+    .hero {
+      padding: 80px 0 60px;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .gold {
+      color: var(--gold);
+    }
+
+    .box {
+      background: rgba(0,0,0,0.6);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 20px;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 60px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 32px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      Advocacia Exemplo
+      <small>OAB 20861</small>
+    </div>
+    <a
+      class="btn btn-primary"
+      href="https://wa.me/5500000000000"
+      target="_blank"
+      onclick="return gtag_report_conversion('https://wa.me/5500000000000');"
+    >
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Seu veículo está em risco de <span class="gold">busca e apreensão?</span></h1>
+
+    <p>
+      Receba orientação jurídica rápida e entenda quais medidas podem ser avaliadas no seu caso.
+    </p>
+
+    <br>
+
+    <a
+      class="btn btn-primary"
+      href="https://wa.me/5500000000000"
+      target="_blank"
+      onclick="return gtag_report_conversion('https://wa.me/5500000000000');"
+    >
+      Falar no WhatsApp agora
+    </a>
+
+    <div class="box">
+      <strong class="gold">Quando procurar ajuda:</strong>
+      <ul>
+        <li>Parcelas em atraso</li>
+        <li>Recebeu notificação do banco</li>
+        <li>Dívida aumentando</li>
+        <li>Medo de perder o veículo</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="container grid">
+  <div class="box">
+    <strong class="gold">Análise completa</strong>
+    <p>Verificação do contrato e encargos.</p>
+  </div>
+
+  <div class="box">
+    <strong class="gold">Estratégia jurídica</strong>
+    <p>Definição do melhor caminho para o caso.</p>
+  </div>
+
+  <div class="box">
+    <strong class="gold">Atendimento rápido</strong>
+    <p>Resposta direta via WhatsApp.</p>
+  </div>
+
+  <div class="box">
+    <strong class="gold">Orientação objetiva</strong>
+    <p>Sem enrolação, foco no seu problema.</p>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Fale agora com um advogado</h2>
+
+    <p>Quanto antes agir, melhor a avaliação do seu caso.</p>
+
+    <br>
+
+    <a
+      class="btn btn-primary"
+      href="https://wa.me/5500000000000"
+      target="_blank"
+      onclick="return gtag_report_conversion('https://wa.me/5500000000000');"
+    >
+      Iniciar conversa
+    </a>
+  </div>
+</section>
+
+<footer>
+  Advocacia Exemplo - OAB 00000 - (00) 00000-0000
+</footer>
+
+</body>
+</html>
